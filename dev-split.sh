@@ -143,10 +143,10 @@ start() {
     run_pane "$SESSION_NAME:dev.1" "$ADMIN_UI_DIR" "ADMIN UI" "nvm install && yarn && yarn dev" login
 
     # Pane 2: Server (middle-left)
-    run_pane "$SESSION_NAME:dev.2" "$CORE_DIR" "SERVER" "echo 'Waiting for Docker services to start...' && sleep 10 && ./scripts/server watch"
+    run_pane "$SESSION_NAME:dev.2" "$CORE_DIR" "SERVER" "echo 'Waiting for Docker services to start...' && sleep 10 && ./scripts/server watch" login
 
     # Pane 3: Server Admin (middle-right)
-    run_pane "$SESSION_NAME:dev.3" "$CORE_DIR" "SERVER ADMIN" "echo 'Waiting for Docker services to start...' && sleep 10 && ./scripts/server-admin watch"
+    run_pane "$SESSION_NAME:dev.3" "$CORE_DIR" "SERVER ADMIN" "echo 'Waiting for Docker services to start...' && sleep 10 && ./scripts/server-admin watch" login
 
     # Pane 4: Docker Compose (bottom - full width)
     run_pane "$SESSION_NAME:dev.4" "$CORE_DIR" "DOCKER COMPOSE" "docker-compose up"
